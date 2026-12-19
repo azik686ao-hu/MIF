@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog — MIF Build | Faqat eng yaxshisidan</title>
+  <meta name="description" content="MIF Build qurilish mollari katalogi: sement, g'isht, elektr asboblar, bo'yoqlar, gipsokarton va santexnika." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-catalog">
+
+  <!-- YUQORI AXBOROT PANELI -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani — 24/7 buyurtma</span>
+        <span class="divider">|</span>
+        <span><i class="fa-solid fa-truck-fast"></i> 500 000 so'mdan yuqori xaridda bepul yetkazish</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <span class="divider">|</span>
+        <button class="lang-btn" id="currencyToggle" title="Valyutani almashtirish">UZS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ASOSIY HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="MIF Build Bosh sahifa">
+        <span class="brand-mark">M</span>
+        <div class="brand-text">
+          <strong>MIF <span>BUILD</span></strong>
+          <small>Faqat eng yaxshisidan</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="MIF Build.htm" class="nav-link active">Katalog</a>
+        <a href="aksiya.html" class="nav-link">Aksiyalar <span class="badge-dot"></span></a>
+        <a href="index.html#calculator" class="nav-link">Kalkulyator</a>
+        <a href="index.html#about" class="nav-link">Biz haqimizda</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Qidirish" title="Qidirish (Ctrl+K)">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Saralanganlar" title="Saralanganlar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn cart-trigger" id="openCartBtn" aria-label="Savat" title="Savat">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- KATALOG HERO / SARLAVHA -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Bosh sahifa</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Katalog</span>
+      </div>
+      <div class="page-hero-row">
+        <div>
+          <span class="eyebrow">To'liq assortiment</span>
+          <h1>Qurilish mollari katalogi</h1>
+          <p>Original brendlar, ulgurji va chakana narxlar. Filtrlar yordamida kerakli materialni tez toping.</p>
+        </div>
+        <div class="catalog-quick-stats">
+          <div>
+            <strong id="visibleCount">12</strong>
+            <span>Ko'rsatilmoqda</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>Asl sifat</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATALOG ASOSIY QISM -->
+  <section class="section">
+    <div class="container catalog-layout">
+
+      <!-- YON FILTR PANELI -->
+      <aside class="catalog-sidebar" id="catalogSidebar">
+        <div class="sidebar-head">
+          <h3><i class="fa-solid fa-sliders"></i> Filtrlar</h3>
+          <button class="reset-btn" id="resetFiltersBtn">Tozalash</button>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="catalogSearch">Nomi bo'yicha qidirish</label>
+          <div class="input-icon">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="catalogSearch" placeholder="Masalan: Bosch, sement..." />
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Kategoriya</span>
+          <div class="filter-list" id="categoryFilterList">
+            <label class="check-item"><input type="radio" name="cat" value="all" checked /> <span>Barchasi</span></label>
+            <label class="check-item"><input type="radio" name="cat" value="quruq" /> <span>Sement &amp; Quruq aralashmalar</span></label>
+            <label class="check-item"><input type="radio" name="cat" value="asbob" /> <span>Elektr asboblar</span></label>
+            <label class="check-item"><input type="radio" name="cat" value="boyoq" /> <span>Bo'yoq &amp; Laklar</span></label>
+            <label class="check-item"><input type="radio" name="cat" value="santexnika" /> <span>Santexnika &amp; Kafel</span></label>
+            <label class="check-item"><input type="radio" name="cat" value="elektr" /> <span>Elektr &amp; Kabel</span></label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <span class="filter-label">Brend</span>
+          <div class="filter-list" id="brandFilterList">
+            <label class="check-item"><input type="checkbox" value="Bosch" /> <span>Bosch</span></label>
+            <label class="check-item"><input type="checkbox" value="DeWALT" /> <span>DeWALT</span></label>
+            <label class="check-item"><input type="checkbox" value="Makita" /> <span>Makita</span></label>
+            <label class="check-item"><input type="checkbox" value="Knauf" /> <span>Knauf</span></label>
+            <label class="check-item"><input type="checkbox" value="Tikkurila" /> <span>Tikkurila</span></label>
+            <label class="check-item"><input type="checkbox" value="Ceresit" /> <span>Ceresit</span></label>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <label class="filter-label" for="maxPriceRange">
+            Maksimal narx: <strong id="maxPriceLabel">3 000 000 so'm</strong>
+          </label>
+          <input type="range" id="maxPriceRange" min="50000" max="3000000" step="50000" value="3000000" class="range-input" />
+        </div>
+
+        <div class="filter-group">
+          <label class="check-item">
+            <input type="checkbox" id="onlyDiscountCheck" />
+            <span>Faqat chegirmadagilar</span>
+          </label>
+          <label class="check-item">
+            <input type="checkbox" id="onlyStockCheck" />
+            <span>Faqat omborda borlar</span>
+          </label>
+        </div>
+
+        <div class="sidebar-help">
+          <h4>Yordam kerakmi?</h4>
+          <p>Usta yoki menejer bilan bog'lanib, obyekt uchun aniq smeta oling.</p>
+          <a href="tel:+998990867652" class="btn btn-black btn-block"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        </div>
+      </aside>
+
+      <!-- MAHSULOTLAR QISMI -->
+      <div class="catalog-main">
+        <div class="catalog-toolbar">
+          <button class="btn btn-outline-dark mobile-filter-btn" id="openFilterDrawerBtn">
+            <i class="fa-solid fa-sliders"></i> Filtrlar
+          </button>
+
+          <div class="toolbar-info">
+            <span id="toolbarResultText">12 ta mahsulot topildi</span>
+          </div>
+
+          <div class="toolbar-right">
+            <select id="sortSelect" class="sort-select" aria-label="Saralash">
+              <option value="popular">Ommabopligi bo'yicha</option>
+              <option value="price_asc">Avval arzonlari</option>
+              <option value="price_desc">Avval qimmatlari</option>
+              <option value="rating">Reytingi yuqorilar</option>
+            </select>
+            <div class="view-toggle">
+              <button class="icon-btn active" id="gridViewBtn" title="Katak ko'rinish"><i class="fa-solid fa-grip"></i></button>
+              <button class="icon-btn" id="listViewBtn" title="Ro'yxat ko'rinish"><i class="fa-solid fa-list"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="catalogGrid"></div>
+
+        <div class="empty-state" id="emptyState" style="display:none;">
+          <i class="fa-solid fa-box-open"></i>
+          <h3>Hech qanday mahsulot topilmadi</h3>
+          <p>Filtr shartlarini o'zgartirib ko'ring yoki qidiruv so'zini tozalang.</p>
+          <button class="btn btn-black" id="emptyResetBtn">Filtrlarni tozalash</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TEZ KO'RISH (QUICK VIEW) MODALI -->
+  <div class="modal" id="quickViewModal" aria-hidden="true">
+    <div class="modal-card modal-wide">
+      <button class="modal-close" id="closeQuickViewBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      <div class="qv-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-mark">M</span>
+          <div class="brand-text">
+            <strong>MIF <span>BUILD</span></strong>
+            <small>Faqat eng yaxshisidan</small>
+          </div>
+        </a>
+        <p>Sifatli qurilish mollari va professional asboblar markazi. 2026-yil standartlariga mos xizmat.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sahifalar</h4>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="MIF Build.htm">Katalog</a>
+        <a href="aksiya.html">Aksiyalar</a>
+        <a href="index.html#calculator">Kalkulyator</a>
+      </div>
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <a href="#"><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani</a>
+        <a href="#"><i class="fa-solid fa-clock"></i> Har kuni: 08:00 — 21:00</a>
+      </div>
+      <div class="footer-col">
+        <h4>Yangiliklarga obuna</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Email manzilingiz" required />
+          <button type="submit" class="btn btn-white">OK</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 MIF Build. Barcha huquqlar himoyalangan.</span>
+      <span>Faqat eng yaxshisidan</span>
+    </div>
+  </footer>
+
+  <!-- SAVAT DRAWER -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Savat <span id="cartDrawerCount">(0)</span></h3>
+      <button class="icon-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <p class="empty-msg">Savat hozircha bo'sh.</p>
+    </div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Jami:</span>
+        <strong id="cartTotalPrice">0 so'm</strong>
+      </div>
+      <button class="btn btn-black btn-block" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- AZIK AI -->
+  <button class="ai-fab" id="aiFab" aria-label="AZIK AI yordamchi">
+    <i class="fa-solid fa-robot"></i>
+    <span>AZIK AI</span>
+  </button>
+
+  <div class="ai-panel" id="aiPanel" aria-hidden="true">
+    <div class="ai-head">
+      <div>
+        <strong>AZIK AI</strong>
+        <small>MIF Build maslahatchisi</small>
+      </div>
+      <button id="closeAiBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="ai-msg bot">Salom! Katalogdan kerakli mahsulotni topishga yordam beraman. Masalan: "Bosch", "sement" yoki "bo'yoq" deb yozing.</div>
+    </div>
+    <form class="ai-form" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Savol yozing..." autocomplete="off" />
+      <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const PRODUCTS = [
+        {
+          id: 'mb-101', name: 'Portland Sement M500 D0 (50 kg)', brand: 'Ceresit', category: 'quruq',
+          price: 58000, oldPrice: 65000, rating: 4.9, reviews: 142, stock: true, badge: 'HIT',
+          img: 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80',
+          desc: 'Yuqori mustahkamlikka ega Portland sement. Poydevor, beton plita va styajka ishlari uchun ideal.'
+        },
+        {
+          id: 'mb-102', name: 'Bosch GBH 2-26 DRE Perforator', brand: 'Bosch', category: 'asbob',
+          price: 1890000, oldPrice: 2300000, rating: 5.0, reviews: 96, stock: true, badge: '-18%',
+          img: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80',
+          desc: '800 Vt quvvatli professional perforator. Beton, g\'isht va metallni tez burg\'ulash uchun.'
+        },
+        {
+          id: 'mb-103', name: 'Tikkurila Euro Matt Oq (10 L)', brand: 'Tikkurila', category: 'boyoq',
+          price: 420000, oldPrice: 0, rating: 4.8, reviews: 78, stock: true, badge: 'YANGI',
+          img: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80',
+          desc: 'Hidsiz, yuvilishga chidamli matoviy ichki bo\'yoq. Shift va devorlarga tekis yotadi.'
+        },
+        {
+          id: 'mb-104', name: 'DeWALT Akkumulyatorli Drel 20V', brand: 'DeWALT', category: 'asbob',
+          price: 1450000, oldPrice: 1680000, rating: 4.9, reviews: 115, stock: true, badge: 'PRO',
+          img: 'https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80',
+          desc: '2 ta akkumulyator va zaryadlovchi bilan. Usta va qurilish brigadalari uchun ishonchli tanlov.'
+        },
+        {
+          id: 'mb-105', name: 'Knauf Rotband Gipsli Shtukaturka (30 kg)', brand: 'Knauf', category: 'quruq',
+          price: 68000, oldPrice: 74000, rating: 4.9, reviews: 210, stock: true, badge: 'HIT',
+          img: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80',
+          desc: 'Devor va shiftlarni tekislash uchun universal quruq aralashma. Yoriq tushmaydi.'
+        },
+        {
+          id: 'mb-106', name: 'Makita GA5030R Bolgarka (125 mm)', brand: 'Makita', category: 'asbob',
+          price: 920000, oldPrice: 1050000, rating: 4.8, reviews: 64, stock: true, badge: '-12%',
+          img: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80',
+          desc: '720 Vt yengil va qulay burchakli silliqlash mashinasi. Metall va kafel kesish uchun.'
+        },
+        {
+          id: 'mb-107', name: 'Ceresit CM 11 Plus Kafel Yelim (25 kg)', brand: 'Ceresit', category: 'quruq',
+          price: 64000, oldPrice: 0, rating: 4.7, reviews: 88, stock: true, badge: '',
+          img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80',
+          desc: 'Ichki va tashqi kafel yotqizish uchun namlikka chidamli yuqori yopishqoqlikdagi yelim.'
+        },
+        {
+          id: 'mb-108', name: 'Tikkurila Fasad Akril Bo\'yoq (15 L)', brand: 'Tikkurila', category: 'boyoq',
+          price: 690000, oldPrice: 780000, rating: 4.9, reviews: 53, stock: true, badge: '-11%',
+          img: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80',
+          desc: 'Quyosh nuri, yomg\'ir va sovuqqa chidamli tashqi fasad bo\'yog\'i.'
+        },
+        {
+          id: 'mb-109', name: 'Knauf Gipsokarton 12.5 mm (Namlikka chidamli)', brand: 'Knauf', category: 'quruq',
+          price: 89000, oldPrice: 0, rating: 4.8, reviews: 134, stock: true, badge: '',
+          img: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80',
+          desc: 'Hammom va oshxona devorlari hamda shiftlar uchun yashil namlikka chidamli list.'
+        },
+        {
+          id: 'mb-110', name: 'Grohe Minimalist Qora Smesitel', brand: 'Bosch', category: 'santexnika',
+          price: 1240000, oldPrice: 1490000, rating: 4.9, reviews: 41, stock: true, badge: 'NEW',
+          img: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80',
+          desc: 'Matoviy qora qoplamali, keramika kartrijli zamonaviy oshxona va hammom smesiteli.'
+        },
+        {
+          id: 'mb-111', name: 'VVGng-LS 3x2.5 Mis Kabel (100 m)', brand: 'DeWALT', category: 'elektr',
+          price: 1180000, oldPrice: 1320000, rating: 4.9, reviews: 72, stock: true, badge: 'HIT',
+          img: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=800&q=80',
+          desc: 'Yonmaydigan izolyatsiyali, 100% toza mis sim. Rozetka va kuchlanish tarmoqlari uchun.'
+        },
+        {
+          id: 'mb-112', name: 'Makita Lazerli Uroven (Yashil nur)', brand: 'Makita', category: 'asbob',
+          price: 2150000, oldPrice: 2590000, rating: 5.0, reviews: 39, stock: false, badge: 'TOP',
+          img: 'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80',
+          desc: '360° yashil lazer nuri, 30 metrgacha aniq o\'lchov. Shtativ va keysi bilan.'
+        }
+      ];
+
+      const CART_KEY = 'mif_build_cart_v1';
+      let cart = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => document.querySelectorAll(s);
+
+      function formatUZS(num) {
+        return Number(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+      }
+
+      function showToast(msg) {
+        const t = $('#toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.remove('show'), 2500);
+      }
+
+      function saveCart() {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        renderCart();
+      }
+
+      function renderCart() {
+        const count = cart.reduce((s, i) => s + i.qty, 0);
+        const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        $('#cartCount').textContent = count;
+        $('#cartDrawerCount').textContent = '(' + count + ')';
+        $('#cartTotalPrice').textContent = formatUZS(total);
+        const box = $('#cartItemsContainer');
+        if (!cart.length) {
+          box.innerHTML = '<p class="empty-msg">Savat hozircha bo\'sh.</p>';
+          return;
+        }
+        box.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}" />
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <strong>${formatUZS(item.price)}</strong>
+              <div class="qty-row">
+                <button data-act="dec" data-id="${item.id}">-</button>
+                <span>${item.qty}</span>
+                <button data-act="inc" data-id="${item.id}">+</button>
+                <button class="del-btn" data-act="del" data-id="${item.id}"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      function getFilteredProducts() {
+        const q = ($('#catalogSearch').value || '').trim().toLowerCase();
+        const cat = (document.querySelector('input[name="cat"]:checked') || {}).value || 'all';
+        const brands = Array.from($$('#brandFilterList input:checked')).map(i => i.value);
+        const maxPrice = Number($('#maxPriceRange').value);
+        const onlyDisc = $('#onlyDiscountCheck').checked;
+        const onlyStock = $('#onlyStockCheck').checked;
+        const sort = $('#sortSelect').value;
+
+        let list = PRODUCTS.filter(p => {
+          if (cat !== 'all' && p.category !== cat) return false;
+          if (brands.length && !brands.includes(p.brand)) return false;
+          if (p.price > maxPrice) return false;
+          if (onlyDisc && !p.oldPrice) return false;
+          if (onlyStock && !p.stock) return false;
+          if (q && !(p.name.toLowerCase().includes(q) || p.brand.toLowerCase().includes(q) || p.desc.toLowerCase().includes(q))) return false;
+          return true;
+        });
+
+        if (sort === 'price_asc') list.sort((a, b) => a.price - b.price);
+        if (sort === 'price_desc') list.sort((a, b) => b.price - a.price);
+        if (sort === 'rating') list.sort((a, b) => b.rating - a.rating);
+        return list;
+      }
+
+      function renderCatalog() {
+        const list = getFilteredProducts();
+        const grid = $('#catalogGrid');
+        $('#visibleCount').textContent = list.length;
+        $('#toolbarResultText').textContent = `${list.length} ta mahsulot topildi`;
+
+        if (!list.length) {
+          grid.innerHTML = '';
+          $('#emptyState').style.display = 'block';
+          return;
+        }
+        $('#emptyState').style.display = 'none';
+
+        grid.innerHTML = list.map(p => `
+          <article class="product-card">
+            <div class="product-thumb">
+              ${p.badge ? `<span class="p-badge ${p.badge.startsWith('-') ? 'p-badge-dark' : ''}">${p.badge}</span>` : ''}
+              <button class="wish-btn" aria-label="Saralangan"><i class="fa-regular fa-heart"></i></button>
+              <img src="${p.img}" alt="${p.name}" data-qv="${p.id}" style="cursor:pointer;" />
+            </div>
+            <div class="product-body">
+              <span class="p-cat">${p.brand} · ${p.stock ? 'Omborda bor' : 'Buyurtma asosida'}</span>
+              <h3 data-qv="${p.id}" style="cursor:pointer;">${p.name}</h3>
+              <div class="p-rating"><i class="fa-solid fa-star"></i> ${p.rating} <span>(${p.reviews} sharh)</span></div>
+              <div class="p-price-row">
+                <div>
+                  <strong class="price-val">${formatUZS(p.price)}</strong>
+                  ${p.oldPrice ? `<del class="old-price">${formatUZS(p.oldPrice)}</del>` : ''}
+                </div>
+                <button class="add-cart-btn" data-add="${p.id}">
+                  <i class="fa-solid fa-plus"></i> Savatga
+                </button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      function openQuickView(id) {
+        const p = PRODUCTS.find(x => x.id === id);
+        if (!p) return;
+        $('#quickViewContent').innerHTML = `
+          <div class="qv-img"><img src="${p.img}" alt="${p.name}" /></div>
+          <div class="qv-info">
+            <span class="eyebrow">${p.brand}</span>
+            <h2>${p.name}</h2>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> ${p.rating} <span>(${p.reviews} sharh)</span></div>
+            <p class="qv-desc">${p.desc}</p>
+            <div class="qv-price">
+              <strong>${formatUZS(p.price)}</strong>
+              ${p.oldPrice ? `<del>${formatUZS(p.oldPrice)}</del>` : ''}
+            </div>
+            <div class="qv-actions">
+              <button class="btn btn-black btn-lg" data-add="${p.id}"><i class="fa-solid fa-bag-shopping"></i> Savatga qo'shish</button>
+              <a href="tel:+998990867652" class="btn btn-outline-dark btn-lg">Qo'ng'iroq</a>
+            </div>
+          </div>
+        `;
+        $('#quickViewModal').classList.add('open');
+      }
+
+      function resetAllFilters() {
+        $('#catalogSearch').value = '';
+        document.querySelector('input[name="cat"][value="all"]').checked = true;
+        $$('#brandFilterList input').forEach(i => i.checked = false);
+        $('#maxPriceRange').value = 3000000;
+        $('#maxPriceLabel').textContent = formatUZS(3000000);
+        $('#onlyDiscountCheck').checked = false;
+        $('#onlyStockCheck').checked = false;
+        $('#sortSelect').value = 'popular';
+        renderCatalog();
+      }
+
+      // Event listeners
+      $('#catalogSearch').addEventListener('input', renderCatalog);
+      $$('input[name="cat"]').forEach(r => r.addEventListener('change', renderCatalog));
+      $$('#brandFilterList input').forEach(c => c.addEventListener('change', renderCatalog));
+      $('#maxPriceRange').addEventListener('input', (e) => {
+        $('#maxPriceLabel').textContent = formatUZS(e.target.value);
+        renderCatalog();
+      });
+      $('#onlyDiscountCheck').addEventListener('change', renderCatalog);
+      $('#onlyStockCheck').addEventListener('change', renderCatalog);
+      $('#sortSelect').addEventListener('change', renderCatalog);
+      $('#resetFiltersBtn').addEventListener('click', resetAllFilters);
+      $('#emptyResetBtn').addEventListener('click', resetAllFilters);
+
+      $('#gridViewBtn').addEventListener('click', () => {
+        $('#catalogGrid').classList.remove('list-view');
+        $('#gridViewBtn').classList.add('active');
+        $('#listViewBtn').classList.remove('active');
+      });
+      $('#listViewBtn').addEventListener('click', () => {
+        $('#catalogGrid').classList.add('list-view');
+        $('#listViewBtn').classList.add('active');
+        $('#gridViewBtn').classList.remove('active');
+      });
+
+      document.addEventListener('click', (e) => {
+        const addEl = e.target.closest('[data-add]');
+        if (addEl) {
+          const p = PRODUCTS.find(x => x.id === addEl.dataset.add);
+          if (!p) return;
+          const found = cart.find(i => i.id === p.id);
+          if (found) found.qty += 1;
+          else cart.push({ id: p.id, name: p.name, price: p.price, img: p.img, qty: 1 });
+          saveCart();
+          showToast(p.name + " savatga qo'shildi!");
+          return;
+        }
+        const qvEl = e.target.closest('[data-qv]');
+        if (qvEl) return openQuickView(qvEl.dataset.qv);
+
+        const qtyBtn = e.target.closest('[data-act]');
+        if (qtyBtn) {
+          const item = cart.find(i => i.id === qtyBtn.dataset.id);
+          if (!item) return;
+          if (qtyBtn.dataset.act === 'inc') item.qty += 1;
+          if (qtyBtn.dataset.act === 'dec') item.qty = Math.max(1, item.qty - 1);
+          if (qtyBtn.dataset.act === 'del') cart = cart.filter(i => i.id !== item.id);
+          saveCart();
+        }
+      });
+
+      $('#closeQuickViewBtn').addEventListener('click', () => $('#quickViewModal').classList.remove('open'));
+      const toggleCart = (open) => {
+        $('#cartDrawer').classList.toggle('open', open);
+        $('#backdrop').classList.toggle('show', open);
+      };
+      $('#openCartBtn').addEventListener('click', () => toggleCart(true));
+      $('#closeCartBtn').addEventListener('click', () => toggleCart(false));
+      $('#backdrop').addEventListener('click', () => {
+        toggleCart(false);
+        $('#catalogSidebar').classList.remove('open');
+      });
+      $('#openFilterDrawerBtn').addEventListener('click', () => {
+        $('#catalogSidebar').classList.add('open');
+        $('#backdrop').classList.add('show');
+      });
+      $('#mobileMenuBtn').addEventListener('click', () => $('#mainNav').classList.toggle('open'));
+
+      $('#checkoutBtn').addEventListener('click', () => {
+        if (!cart.length) return showToast('Avval savatga mahsulot qo\'shing!');
+        showToast("Buyurtmangiz qabul qilindi! Tez orada bog'lanamiz.");
+        cart = [];
+        saveCart();
+        toggleCart(false);
+      });
+
+      // AZIK AI
+      $('#aiFab').addEventListener('click', () => $('#aiPanel').classList.toggle('open'));
+      $('#closeAiBtn').addEventListener('click', () => $('#aiPanel').classList.remove('open'));
+      $('#aiForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = $('#aiInput');
+        const q = inp.value.trim();
+        if (!q) return;
+        const box = $('#aiMessages');
+        box.innerHTML += `<div class="ai-msg user">${q}</div>`;
+        inp.value = '';
+        const low = q.toLowerCase();
+        let reply = "Katalogimizda 12 ta asosiy pozitsiya bor. Qidiruvga nomini yozib filtrlab ko'rishingiz mumkin.";
+        if (low.includes('bosch')) reply = "Bosch GBH 2-26 DRE perforator — 1 890 000 so'm (-18% chegirma bilan).";
+        else if (low.includes('sement')) reply = "Portland Sement M500 (50 kg) — 58 000 so'm. Omborda mavjud.";
+        setTimeout(() => {
+          box.innerHTML += `<div class="ai-msg bot">${reply}</div>`;
+          box.scrollTop = box.scrollHeight;
+        }, 300);
+      });
+
+      // URL query support (?cat=quruq&q=sement)
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('cat')) {
+        const radio = document.querySelector(`input[name="cat"][value="${params.get('cat')}"]`);
+        if (radio) radio.checked = true;
+      }
+      if (params.get('q')) $('#catalogSearch').value = params.get('q');
+
+      renderCart();
+      renderCatalog();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aksiyalar va Chegirmalar — MIF Build | Faqat eng yaxshisidan</title>
+  <meta name="description" content="MIF Build maxsus aksiyalari: qurilish mollari va professional asboblarga -35% gacha chegirmalar, ulgurji komplektlar va promokodlar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-promo">
+
+  <!-- YUQORI AXBOROT PANELI -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani — 24/7 buyurtma</span>
+        <span class="divider">|</span>
+        <span><i class="fa-solid fa-truck-fast"></i> 500 000 so'mdan yuqori xaridda bepul yetkazish</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <span class="divider">|</span>
+        <button class="lang-btn" id="currencyToggle" title="Valyutani almashtirish">UZS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ASOSIY HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="MIF Build Bosh sahifa">
+        <span class="brand-mark">M</span>
+        <div class="brand-text">
+          <strong>MIF <span>BUILD</span></strong>
+          <small>Faqat eng yaxshisidan</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link">Bosh sahifa</a>
+        <a href="MIF Build.htm" class="nav-link">Katalog</a>
+        <a href="aksiya.html" class="nav-link active">Aksiyalar <span class="badge-dot"></span></a>
+        <a href="index.html#calculator" class="nav-link">Kalkulyator</a>
+        <a href="index.html#about" class="nav-link">Biz haqimizda</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="MIF Build.htm" class="icon-btn" aria-label="Qidirish" title="Katalogdan qidirish">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Saralanganlar" title="Saralanganlar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn cart-trigger" id="openCartBtn" aria-label="Savat" title="Savat">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- AKSIYA HERO & TAYMER -->
+  <section class="page-hero promo-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Bosh sahifa</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Aksiyalar</span>
+      </div>
+      <div class="promo-hero-grid">
+        <div>
+          <span class="hero-badge"><span class="pulse"></span> CHEKLANGAN MUDDATLI TAKLIF</span>
+          <h1>Katta Qurilish Aksiyalari — <span>-35% gacha</span></h1>
+          <p>
+            Professional elektr asboblar, sement, bo'yoq va tayyor usta komplektlariga maxsus narxlar.
+            Aksiya tugaguncha ulgurib qoling!
+          </p>
+          <div class="hero-cta">
+            <a href="#hot-deals" class="btn btn-black btn-lg">Chegirmalarni ko'rish</a>
+            <a href="#bundles" class="btn btn-outline-dark btn-lg">Ulgurji komplektlar</a>
+          </div>
+        </div>
+
+        <div class="countdown-card">
+          <span class="eyebrow">Aksiya tugashiga qoldi</span>
+          <div class="countdown-grid" id="countdownTimer">
+            <div class="cd-box">
+              <strong id="cdDays">04</strong>
+              <span>Kun</span>
+            </div>
+            <div class="cd-box">
+              <strong id="cdHours">18</strong>
+              <span>Soat</span>
+            </div>
+            <div class="cd-box">
+              <strong id="cdMinutes">42</strong>
+              <span>Daqiqa</span>
+            </div>
+            <div class="cd-box">
+              <strong id="cdSeconds">15</strong>
+              <span>Soniya</span>
+            </div>
+          </div>
+          <p class="cd-note"><i class="fa-solid fa-fire"></i> Bugun 47 ta buyurtma chegirma bilan rasmiylashtirildi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMOKODLAR -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Qo'shimcha foyda</span>
+          <h2>Faol promokodlar — nusxalab savatda ishlating</h2>
+        </div>
+      </div>
+
+      <div class="promocode-grid">
+        <div class="promo-code-card">
+          <div>
+            <span class="p-badge p-badge-dark">-10%</span>
+            <h3>Birinchi xarid uchun</h3>
+            <p>Saytdagi barcha mahsulotlarga qo'shimcha 10% chegirma beradi.</p>
+          </div>
+          <div class="code-copy-row">
+            <code>MIF2026</code>
+            <button class="btn btn-black copy-code-btn" data-code="MIF2026">
+              <i class="fa-regular fa-copy"></i> Nusxalash
+            </button>
+          </div>
+        </div>
+
+        <div class="promo-code-card">
+          <div>
+            <span class="p-badge p-badge-dark">-15%</span>
+            <h3>Usta va Prorab bonusi</h3>
+            <p>2 000 000 so'mdan yuqori asbob va material xaridlariga amal qiladi.</p>
+          </div>
+          <div class="code-copy-row">
+            <code>USTAPRO</code>
+            <button class="btn btn-black copy-code-btn" data-code="USTAPRO">
+              <i class="fa-regular fa-copy"></i> Nusxalash
+            </button>
+          </div>
+        </div>
+
+        <div class="promo-code-card">
+          <div>
+            <span class="p-badge p-badge-dark">BEPUL</span>
+            <h3>Bepul yetkazib berish</h3>
+            <p>Toshkent shahri bo'ylab tezkor yuk mashinasi xizmatiga chegirma.</p>
+          </div>
+          <div class="code-copy-row">
+            <code>BUILD35</code>
+            <button class="btn btn-black copy-code-btn" data-code="BUILD35">
+              <i class="fa-regular fa-copy"></i> Nusxalash
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENG YAXSHI CHEGIRMALAR -->
+  <section class="section section-light" id="hot-deals">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Qaynoq takliflar</span>
+          <h2>Chegirmadagi eng mashhur mahsulotlar</h2>
+        </div>
+        <a href="MIF Build.htm" class="link-arrow">To'liq katalog <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">-18%</span>
+            <button class="wish-btn" aria-label="Saralangan"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80" alt="Bosch GBH 2-26 DRE Perforator" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Elektr asbob · Tejaysiz: 410 000 so'm</span>
+            <h3>Bosch GBH 2-26 DRE Perforator</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 5.0 <span>(96 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val">1 890 000 so'm</strong>
+                <del class="old-price">2 300 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-102" data-name="Bosch GBH 2-26 DRE Perforator" data-price="1890000" data-img="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">-14%</span>
+            <button class="wish-btn" aria-label="Saralangan"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="DeWALT Akkumulyatorli Drel 20V" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Elektr asbob · Tejaysiz: 230 000 so'm</span>
+            <h3>DeWALT Akkumulyatorli Drel 20V</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 4.9 <span>(115 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val">1 450 000 so'm</strong>
+                <del class="old-price">1 680 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-104" data-name="DeWALT Akkumulyatorli Drel 20V" data-price="1450000" data-img="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">-17%</span>
+            <button class="wish-btn" aria-label="Saralangan"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="Makita Lazerli Uroven" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">O'lchov asbobi · Tejaysiz: 440 000 so'm</span>
+            <h3>Makita Lazerli Uroven (Yashil nur)</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 5.0 <span>(39 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val">2 150 000 so'm</strong>
+                <del class="old-price">2 590 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-112" data-name="Makita Lazerli Uroven (Yashil nur)" data-price="2150000" data-img="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">-12%</span>
+            <button class="wish-btn" aria-label="Saralangan"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80" alt="Makita GA5030R Bolgarka" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Elektr asbob · Tejaysiz: 130 000 so'm</span>
+            <h3>Makita GA5030R Bolgarka (125 mm)</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 4.8 <span>(64 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val">920 000 so'm</strong>
+                <del class="old-price">1 050 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-106" data-name="Makita GA5030R Bolgarka (125 mm)" data-price="920000" data-img="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ULGURJI KOMPLEKTLAR -->
+  <section class="section" id="bundles">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Tayyor yechimlar</span>
+          <h2>Ulgurji va Prorab komplektlari</h2>
+        </div>
+      </div>
+
+      <div class="bundle-grid">
+        <div class="bundle-card">
+          <div class="bundle-top">
+            <span class="p-badge">KOMPLEKT #1</span>
+            <span class="bundle-save">Tejaysiz: 350 000 so'm</span>
+          </div>
+          <h3>"Ta'mir Boshlanishi" To'plami</h3>
+          <p>1 xonali kvartirani qora suvoqdan chiqarish uchun eng kerakli baza.</p>
+          <ul class="bundle-list">
+            <li><i class="fa-solid fa-check"></i> 20 qop Portland Sement M500 (50 kg)</li>
+            <li><i class="fa-solid fa-check"></i> 15 qop Knauf Rotband Shtukaturka (30 kg)</li>
+            <li><i class="fa-solid fa-check"></i> 2 chelak Gruntovka (10 L)</li>
+            <li><i class="fa-solid fa-check"></i> Toshkent bo'ylab bepul yetkazish</li>
+          </ul>
+          <div class="bundle-foot">
+            <div>
+              <strong>2 150 000 so'm</strong>
+              <del>2 500 000 so'm</del>
+            </div>
+            <button class="btn btn-black add-cart-btn" data-id="bnd-01" data-name="Komplekt: Ta'mir Boshlanishi" data-price="2150000" data-img="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80">
+              Savatga
+            </button>
+          </div>
+        </div>
+
+        <div class="bundle-card bundle-featured">
+          <div class="bundle-top">
+            <span class="p-badge p-badge-light">ENG FOYDALI</span>
+            <span class="bundle-save">Tejaysiz: 850 000 so'm</span>
+          </div>
+          <h3>"Pro Usta" Asboblar To'plami</h3>
+          <p>Brigada va professional ustalar uchun kuchli 3 ta original asbob bir joyda.</p>
+          <ul class="bundle-list">
+            <li><i class="fa-solid fa-check"></i> Bosch GBH 2-26 DRE Perforator</li>
+            <li><i class="fa-solid fa-check"></i> DeWALT Akkumulyatorli Drel 20V</li>
+            <li><i class="fa-solid fa-check"></i> Makita GA5030R Bolgarka (125 mm)</li>
+            <li><i class="fa-solid fa-check"></i> +150 Bonus ball sovg'a!</li>
+          </ul>
+          <div class="bundle-foot">
+            <div>
+              <strong>3 990 000 so'm</strong>
+              <del>4 840 000 so'm</del>
+            </div>
+            <button class="btn btn-white add-cart-btn" data-id="bnd-02" data-name="Komplekt: Pro Usta Asboblar" data-price="3990000" data-img="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80">
+              Savatga
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DREL BONUS DASTURI -->
+  <section class="promo-banner">
+    <div class="container promo-inner">
+      <div>
+        <span class="eyebrow eyebrow-light">Sodiqlik dasturi</span>
+        <h2>Har bir drel xaridiga <span>bonus ballar</span> yig'ing</h2>
+        <p>Ballaringizni keyingi sement, bo'yoq yoki santexnika xaridlarida 100% chegirma sifatida ishlatishingiz mumkin.</p>
+      </div>
+      <div class="promo-actions">
+        <a href="MIF Build.htm?cat=asbob" class="btn btn-white btn-lg">Asboblarni tanlash</a>
+        <a href="tel:+998990867652" class="btn btn-outline-white btn-lg">+998 99-086-76-52</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-mark">M</span>
+          <div class="brand-text">
+            <strong>MIF <span>BUILD</span></strong>
+            <small>Faqat eng yaxshisidan</small>
+          </div>
+        </a>
+        <p>Sifatli qurilish mollari va professional asboblar markazi. 2026-yil standartlariga mos xizmat.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sahifalar</h4>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="MIF Build.htm">Katalog</a>
+        <a href="aksiya.html">Aksiyalar</a>
+        <a href="index.html#calculator">Kalkulyator</a>
+      </div>
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <a href="#"><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani</a>
+        <a href="#"><i class="fa-solid fa-clock"></i> Har kuni: 08:00 — 21:00</a>
+      </div>
+      <div class="footer-col">
+        <h4>Yangiliklarga obuna</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Email manzilingiz" required />
+          <button type="submit" class="btn btn-white">OK</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 MIF Build. Barcha huquqlar himoyalangan.</span>
+      <span>Faqat eng yaxshisidan</span>
+    </div>
+  </footer>
+
+  <!-- SAVAT DRAWER -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Savat <span id="cartDrawerCount">(0)</span></h3>
+      <button class="icon-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <p class="empty-msg">Savat hozircha bo'sh.</p>
+    </div>
+    <div class="drawer-foot">
+      <div class="promo-input-row">
+        <input type="text" id="promoCodeInput" placeholder="Promokod (masalan: MIF2026)" />
+        <button class="btn btn-outline-dark" id="applyPromoBtn">Qo'llash</button>
+      </div>
+      <div class="total-row">
+        <span>Jami:</span>
+        <strong id="cartTotalPrice">0 so'm</strong>
+      </div>
+      <button class="btn btn-black btn-block" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- AZIK AI -->
+  <button class="ai-fab" id="aiFab" aria-label="AZIK AI yordamchi">
+    <i class="fa-solid fa-robot"></i>
+    <span>AZIK AI</span>
+  </button>
+
+  <div class="ai-panel" id="aiPanel" aria-hidden="true">
+    <div class="ai-head">
+      <div>
+        <strong>AZIK AI</strong>
+        <small>MIF Build maslahatchisi</small>
+      </div>
+      <button id="closeAiBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="ai-msg bot">Salom! Eng foydali aksiya yoki promokodni topishga yordam beraymi? Masalan: <strong>MIF2026</strong> kodi 10% chegirma beradi!</div>
+    </div>
+    <form class="ai-form" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Savol yozing..." autocomplete="off" />
+      <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const CART_KEY = 'mif_build_cart_v1';
+      let cart = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+      let appliedDiscount = 0;
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => document.querySelectorAll(s);
+
+      function formatUZS(num) {
+        return Math.round(Number(num)).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+      }
+
+      function showToast(msg) {
+        const t = $('#toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.remove('show'), 2600);
+      }
+
+      function saveCart() {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        renderCart();
+      }
+
+      function renderCart() {
+        const count = cart.reduce((s, i) => s + i.qty, 0);
+        const subtotal = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        const total = subtotal * (1 - appliedDiscount);
+        $('#cartCount').textContent = count;
+        $('#cartDrawerCount').textContent = '(' + count + ')';
+        $('#cartTotalPrice').textContent = formatUZS(total) + (appliedDiscount > 0 ? ` (-${appliedDiscount * 100}%)` : '');
+
+        const box = $('#cartItemsContainer');
+        if (!cart.length) {
+          box.innerHTML = '<p class="empty-msg">Savat hozircha bo\'sh.</p>';
+          return;
+        }
+        box.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}" />
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <strong>${formatUZS(item.price)}</strong>
+              <div class="qty-row">
+                <button data-act="dec" data-id="${item.id}">-</button>
+                <span>${item.qty}</span>
+                <button data-act="inc" data-id="${item.id}">+</button>
+                <button class="del-btn" data-act="del" data-id="${item.id}"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Countdown Timer (4 kun, 18 soat oldinga)
+      let targetTime = Date.now() + ((4 * 86400 + 18 * 3600 + 42 * 60 + 15) * 1000);
+      function tickCountdown() {
+        const diff = Math.max(0, targetTime - Date.now());
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        $('#cdDays').textContent = String(d).padStart(2, '0');
+        $('#cdHours').textContent = String(h).padStart(2, '0');
+        $('#cdMinutes').textContent = String(m).padStart(2, '0');
+        $('#cdSeconds').textContent = String(s).padStart(2, '0');
+      }
+      tickCountdown();
+      setInterval(tickCountdown, 1000);
+
+      // Promokod nusxalash
+      $$('.copy-code-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const code = btn.dataset.code;
+          if (navigator.clipboard) navigator.clipboard.writeText(code).catch(() => {});
+          $('#promoCodeInput').value = code;
+          showToast(`Promokod "${code}" nusxalandi!`);
+        });
+      });
+
+      // Promokod qo'llash
+      $('#applyPromoBtn').addEventListener('click', () => {
+        const code = ($('#promoCodeInput').value || '').trim().toUpperCase();
+        if (code === 'MIF2026') {
+          appliedDiscount = 0.10;
+          showToast('MIF2026 qo\'llandi: -10% chegirma!');
+        } else if (code === 'USTAPRO') {
+          appliedDiscount = 0.15;
+          showToast('USTAPRO qo\'llandi: -15% chegirma!');
+        } else if (code === 'BUILD35') {
+          appliedDiscount = 0.05;
+          showToast('BUILD35 qo\'llandi: bepul yetkazish + 5%!');
+        } else {
+          appliedDiscount = 0;
+          showToast('Noto\'g\'ri promokod.');
+        }
+        renderCart();
+      });
+
+      // Savatga qo'shish va boshqarish
+      document.addEventListener('click', (e) => {
+        const addBtn = e.target.closest('.add-cart-btn');
+        if (addBtn) {
+          const { id, name, price, img } = addBtn.dataset;
+          const found = cart.find(i => i.id === id);
+          if (found) found.qty += 1;
+          else cart.push({ id, name, price: Number(price), img, qty: 1 });
+          saveCart();
+          showToast(name + " savatga qo'shildi!");
+          return;
+        }
+        const qtyBtn = e.target.closest('[data-act]');
+        if (qtyBtn) {
+          const item = cart.find(i => i.id === qtyBtn.dataset.id);
+          if (!item) return;
+          if (qtyBtn.dataset.act === 'inc') item.qty += 1;
+          if (qtyBtn.dataset.act === 'dec') item.qty = Math.max(1, item.qty - 1);
+          if (qtyBtn.dataset.act === 'del') cart = cart.filter(i => i.id !== item.id);
+          saveCart();
+        }
+      });
+
+      const toggleCart = (open) => {
+        $('#cartDrawer').classList.toggle('open', open);
+        $('#backdrop').classList.toggle('show', open);
+      };
+      $('#openCartBtn').addEventListener('click', () => toggleCart(true));
+      $('#closeCartBtn').addEventListener('click', () => toggleCart(false));
+      $('#backdrop').addEventListener('click', () => toggleCart(false));
+      $('#mobileMenuBtn').addEventListener('click', () => $('#mainNav').classList.toggle('open'));
+
+      $('#checkoutBtn').addEventListener('click', () => {
+        if (!cart.length) return showToast('Avval savatga mahsulot qo\'shing!');
+        showToast("Buyurtmangiz qabul qilindi! Tez orada bog'lanamiz.");
+        cart = [];
+        appliedDiscount = 0;
+        saveCart();
+        toggleCart(false);
+      });
+
+      // AZIK AI
+      $('#aiFab').addEventListener('click', () => $('#aiPanel').classList.toggle('open'));
+      $('#closeAiBtn').addEventListener('click', () => $('#aiPanel').classList.remove('open'));
+      $('#aiForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const inp = $('#aiInput');
+        const q = inp.value.trim();
+        if (!q) return;
+        const box = $('#aiMessages');
+        box.innerHTML += `<div class="ai-msg user">${q}</div>`;
+        inp.value = '';
+        const low = q.toLowerCase();
+        let reply = "Eng foydali taklifimiz — \"Pro Usta\" asboblar komplekti (850 000 so'm tejaladi) yoki MIF2026 promokodi.";
+        if (low.includes('promo') || low.includes('kod')) reply = "Faol promokodlar: MIF2026 (-10%), USTAPRO (-15%), BUILD35 (bepul yetkazish).";
+        setTimeout(() => {
+          box.innerHTML += `<div class="ai-msg bot">${reply}</div>`;
+          box.scrollTop = box.scrollHeight;
+        }, 300);
+      });
+
+      $('#newsletterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        showToast("Muvaffaqiyatli obuna bo'ldingiz!");
+        e.target.reset();
+      });
+
+      renderCart();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MIF Build — Faqat eng yaxshisidan | Qurilish mollari do'koni</title>
+  <meta name="description" content="MIF Build — Toshkentdagi premium qurilish mollari, sement, bo'yoq, elektr va professional asbob-uskunalar do'koni." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="page-home">
+
+  <!-- YUQORI AXBOROT PANELI -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani — 24/7 buyurtma</span>
+        <span class="divider">|</span>
+        <span><i class="fa-solid fa-truck-fast"></i> 500 000 so'mdan yuqori xaridda bepul yetkazish</span>
+      </div>
+      <div class="topbar-right">
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <span class="divider">|</span>
+        <button class="lang-btn" id="currencyToggle" title="Valyutani almashtirish">UZS</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ASOSIY HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="MIF Build Bosh sahifa">
+        <span class="brand-mark">M</span>
+        <div class="brand-text">
+          <strong>MIF <span>BUILD</span></strong>
+          <small>Faqat eng yaxshisidan</small>
+        </div>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <a href="index.html" class="nav-link active">Bosh sahifa</a>
+        <a href="MIF Build.htm" class="nav-link">Katalog</a>
+        <a href="aksiya.html" class="nav-link">Aksiyalar <span class="badge-dot"></span></a>
+        <a href="#calculator" class="nav-link">Kalkulyator</a>
+        <a href="#about" class="nav-link">Biz haqimizda</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="openSearchBtn" aria-label="Qidirish" title="Qidirish (Ctrl+K)">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" id="openWishlistBtn" aria-label="Saralanganlar" title="Saralanganlar">
+          <i class="fa-regular fa-heart"></i>
+          <span class="count-badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn cart-trigger" id="openCartBtn" aria-label="Savat" title="Savat">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="count-badge" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Menyu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- QIDIRUV OVERLAY -->
+  <div class="search-overlay" id="searchOverlay" aria-hidden="true">
+    <div class="search-box">
+      <div class="search-box-head">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="globalSearchInput" placeholder="Sement, perforator, bo'yoq, kafel qidiring..." autocomplete="off" />
+        <button id="closeSearchBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="search-suggestions" id="searchResults">
+        <p class="search-hint">Mashhur qidiruvlar:</p>
+        <div class="chip-row">
+          <a href="MIF Build.htm?q=sement" class="chip">Sement M500</a>
+          <a href="MIF Build.htm?q=perforator" class="chip">Perforator</a>
+          <a href="MIF Build.htm?q=boyoq" class="chip">Fasad bo'yog'i</a>
+          <a href="MIF Build.htm?q=gipsokarton" class="chip">Gipsokarton</a>
+          <a href="MIF Build.htm?q=kabel" class="chip">Mis kabel</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO BO'LIMI -->
+  <section class="hero">
+    <div class="hero-media">
+      <img
+        src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85"
+        alt="MIF Build qurilish maydoni va professional materiallar"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="pulse"></span> 2026 YANGI KOLLEKSIYA &amp; PRO TA'MINOT
+      </div>
+      <h1>Mustahkam qurilish — <span>MIF Build</span> bilan boshlanadi.</h1>
+      <p>
+        Sement, g'isht, professional elektr asboblar, bo'yoqlar va interyer materiallari.
+        Ulgurji va chakana savdo, rasmiy kafolat va Toshkent bo'ylab tezkor yetkazib berish.
+      </p>
+      <div class="hero-cta">
+        <a href="MIF Build.htm" class="btn btn-white btn-lg">
+          Katalogni ochish <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="aksiya.html" class="btn btn-outline-white btn-lg">
+          <i class="fa-solid fa-bolt"></i> Aksiyalar (-35% gacha)
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <strong>4 500+</strong>
+          <span>Asl mahsulotlar</span>
+        </div>
+        <div class="stat-item">
+          <strong>120+</strong>
+          <span>Jahon brendlari</span>
+        </div>
+        <div class="stat-item">
+          <strong>2 soat</strong>
+          <span>Ekspress yetkazish</span>
+        </div>
+        <div class="stat-item">
+          <strong>98.6%</strong>
+          <span>Mamnun mijozlar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HAMKOR BRENDLAR -->
+  <section class="brands-strip">
+    <div class="container">
+      <div class="brands-grid">
+        <span>MAKITA</span>
+        <span>BOSCH</span>
+        <span>KNAUF</span>
+        <span>DeWALT</span>
+        <span>CERESIT</span>
+        <span>Tikkurila</span>
+        <span>HILTI</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KATEGORIYALAR -->
+  <section class="section" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Asosiy bo'limlar</span>
+          <h2>Qurilish uchun barcha kerakli materiallar</h2>
+        </div>
+        <a href="MIF Build.htm" class="link-arrow">Barchasini ko'rish <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+
+      <div class="category-grid">
+        <a href="MIF Build.htm?cat=quruq" class="category-card">
+          <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=900&q=80" alt="Quruq aralashmalar va sement" />
+          <div class="category-info">
+            <small>840+ mahsulot</small>
+            <h3>Sement &amp; Quruq aralashmalar</h3>
+          </div>
+        </a>
+        <a href="MIF Build.htm?cat=asbob" class="category-card">
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=900&q=80" alt="Professional elektr asboblar" />
+          <div class="category-info">
+            <small>620+ mahsulot</small>
+            <h3>Elektr asboblar</h3>
+          </div>
+        </a>
+        <a href="MIF Build.htm?cat=boyoq" class="category-card">
+          <img src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=900&q=80" alt="Bo'yoqlar va laklar" />
+          <div class="category-info">
+            <small>510+ mahsulot</small>
+            <h3>Bo'yoq &amp; Laklar</h3>
+          </div>
+        </a>
+        <a href="MIF Build.htm?cat=santexnika" class="category-card">
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" alt="Santexnika va kafel" />
+          <div class="category-info">
+            <small>480+ mahsulot</small>
+            <h3>Santexnika &amp; Kafel</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENG KO'P SOTILAYOTGAN MAHSULOTLAR -->
+  <section class="section section-light" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Hit savdolar</span>
+          <h2>Mijozlar eng ko'p tanlagan mahsulotlar</h2>
+        </div>
+        <div class="filter-tabs" id="homeFilterTabs">
+          <button class="tab-btn active" data-filter="all">Barchasi</button>
+          <button class="tab-btn" data-filter="quruq">Quruq aralashma</button>
+          <button class="tab-btn" data-filter="asbob">Asboblar</button>
+          <button class="tab-btn" data-filter="boyoq">Bo'yoqlar</button>
+        </div>
+      </div>
+
+      <div class="product-grid" id="homeProductsGrid">
+        <!-- JS orqali dinamik ham ishlaydi, lekin SEO va darhol ko'rinishi uchun tayyor HTML -->
+        <article class="product-card" data-category="quruq" data-id="mb-101">
+          <div class="product-thumb">
+            <span class="p-badge">HIT</span>
+            <button class="wish-btn" aria-label="Saralanganlarga qo'shish"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Portland Sement M500 50kg" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Quruq aralashma</span>
+            <h3>Portland Sement M500 D0 (50 kg)</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 4.9 <span>(142 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val" data-uzs="58000">58 000 so'm</strong>
+                <del class="old-price" data-uzs="65000">65 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-101" data-name="Portland Sement M500 (50 kg)" data-price="58000" data-img="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="asbob" data-id="mb-102">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">-18%</span>
+            <button class="wish-btn" aria-label="Saralanganlarga qo'shish"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80" alt="Bosch Professional Perforator" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Elektr asbob</span>
+            <h3>Bosch GBH 2-26 DRE Perforator</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 5.0 <span>(96 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val" data-uzs="1890000">1 890 000 so'm</strong>
+                <del class="old-price" data-uzs="2300000">2 300 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-102" data-name="Bosch GBH 2-26 DRE Perforator" data-price="1890000" data-img="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="boyoq" data-id="mb-103">
+          <div class="product-thumb">
+            <span class="p-badge">YANGI</span>
+            <button class="wish-btn" aria-label="Saralanganlarga qo'shish"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80" alt="Tikkurila Euro Power Fasad Bo'yog'i" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Bo'yoq &amp; Lak</span>
+            <h3>Tikkurila Euro Matt Oq (10 L)</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 4.8 <span>(78 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val" data-uzs="420000">420 000 so'm</strong>
+              </div>
+              <button class="add-cart-btn" data-id="mb-103" data-name="Tikkurila Euro Matt Oq (10 L)" data-price="420000" data-img="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card" data-category="asbob" data-id="mb-104">
+          <div class="product-thumb">
+            <span class="p-badge p-badge-dark">PRO</span>
+            <button class="wish-btn" aria-label="Saralanganlarga qo'shish"><i class="fa-regular fa-heart"></i></button>
+            <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="DeWALT Drel to'plami" />
+          </div>
+          <div class="product-body">
+            <span class="p-cat">Elektr asbob</span>
+            <h3>DeWALT Akkumulyatorli Drel 20V</h3>
+            <div class="p-rating"><i class="fa-solid fa-star"></i> 4.9 <span>(115 sharh)</span></div>
+            <div class="p-price-row">
+              <div>
+                <strong class="price-val" data-uzs="1450000">1 450 000 so'm</strong>
+                <del class="old-price" data-uzs="1680000">1 680 000 so'm</del>
+              </div>
+              <button class="add-cart-btn" data-id="mb-104" data-name="DeWALT Akkumulyatorli Drel 20V" data-price="1450000" data-img="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80">
+                <i class="fa-solid fa-plus"></i> Savatga
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QURILISH KALKULYATORI -->
+  <section class="section" id="calculator">
+    <div class="container">
+      <div class="calc-shell">
+        <div class="calc-intro">
+          <span class="eyebrow">Aqlli yordamchi</span>
+          <h2>Qurilish materiallari kalkulyatori</h2>
+          <p>Xona maydonini kiriting — MIF Build tizimi kerakli sement, bo'yoq yoki g'isht miqdorini soniyada hisoblab beradi.</p>
+          <div class="calc-type-pills">
+            <button class="calc-pill active" data-calc="paint">Bo'yoq</button>
+            <button class="calc-pill" data-calc="cement">Sement (Styajka)</button>
+            <button class="calc-pill" data-calc="brick">G'isht devor</button>
+          </div>
+        </div>
+
+        <div class="calc-form-card">
+          <div class="form-row">
+            <label for="calcArea">Maydon (m²)</label>
+            <input type="number" id="calcArea" value="45" min="1" max="10000" />
+          </div>
+          <div class="form-row" id="calcSecondRow">
+            <label for="calcLayers" id="calcSecondLabel">Qatlamlar soni</label>
+            <input type="number" id="calcLayers" value="2" min="1" max="10" />
+          </div>
+          <button class="btn btn-black btn-block" id="runCalcBtn">Hisoblash</button>
+          <div class="calc-result" id="calcResult">
+            <span>Natija:</span>
+            <strong id="calcOutput">Taxminan 12 litr bo'yoq kerak</strong>
+            <small id="calcCost">Taxminiy narx: ~504 000 so'm</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROMO BANNER -->
+  <section class="promo-banner">
+    <div class="container promo-inner">
+      <div>
+        <span class="eyebrow eyebrow-light">Ustalar va prorablar uchun</span>
+        <h2>Ulgurji xaridlarga <span>35% gacha</span> maxsus chegirma</h2>
+        <p>Katta obyektlar uchun shaxsiy menejer, bepul smeta hisobi va obyektingizga to'g'ridan-to'g'ri yetkazish.</p>
+      </div>
+      <div class="promo-actions">
+        <a href="aksiya.html" class="btn btn-white btn-lg">Aksiyalarni ko'rish</a>
+        <a href="tel:+998990867652" class="btn btn-outline-white btn-lg">Qo'ng'iroq qilish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFZALLIKLAR -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Nega aynan biz?</span>
+          <h2>MIF Build — ishonch va sifat standarti</h2>
+        </div>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="f-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>100% Asl mahsulot</h3>
+          <p>Barcha asboblar va materiallar rasmiy sertifikat va ishlab chiqaruvchi kafolati bilan beriladi.</p>
+        </div>
+        <div class="feature-card">
+          <div class="f-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+          <h3>Tezkor yetkazish</h3>
+          <p>Buyurtmangiz 2 soat ichida Toshkentning istalgan nuqtasiga yuk mashinalarida yetkaziladi.</p>
+        </div>
+        <div class="feature-card">
+          <div class="f-icon"><i class="fa-solid fa-calculator"></i></div>
+          <h3>Bepul smeta hisobi</h3>
+          <p>Mutaxassislarimiz chizmalaringiz asosida aniq kerakli material miqdorini hisoblab beradi.</p>
+        </div>
+        <div class="feature-card">
+          <div class="f-icon"><i class="fa-solid fa-award"></i></div>
+          <h3>Bonus va ballar</h3>
+          <p>Har bir drel va professional asbob xaridida bonus ballari yig'ilib, keyingi xariddan chegirma beriladi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIJOZLAR SHARHLARI -->
+  <section class="section section-light">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Mijozlar fikri</span>
+          <h2>Biz bilan qurilgan obyektlar egalari nima deydi?</h2>
+        </div>
+      </div>
+      <div class="reviews-grid">
+        <article class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"3 xonali kvartiramni ta'mirlashda hamma materialni MIF Build'dan oldim. Sement ham, Tikkurila bo'yoq ham o'z vaqtida yetib keldi."</p>
+          <div class="reviewer">
+            <strong>Javohir Karimov</strong>
+            <span>Toshkent, Chilonzor</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Brigadamiz uchun Bosch perforator va DeWALT drel oldik. Original ekanligiga kafolat bor, narxi bozordan arzonroq chiqdi."</p>
+          <div class="reviewer">
+            <strong>Rustam Toshmatov</strong>
+            <span>Prorab, 12 yillik tajriba</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Saytdagi kalkulyator juda qulay ekan. Qancha bo'yoq ketishini adashmasdan oldik, ortiqcha xarajat bo'lmadi."</p>
+          <div class="reviewer">
+            <strong>Dilshod Alimov</strong>
+            <span>Sergeli tumani</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand brand-light">
+          <span class="brand-mark">M</span>
+          <div class="brand-text">
+            <strong>MIF <span>BUILD</span></strong>
+            <small>Faqat eng yaxshisidan</small>
+          </div>
+        </a>
+        <p>Sifatli qurilish mollari va professional asboblar markazi. 2026-yil standartlariga mos xizmat.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Sahifalar</h4>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="MIF Build.htm">Katalog</a>
+        <a href="aksiya.html">Aksiyalar</a>
+        <a href="#calculator">Kalkulyator</a>
+      </div>
+      <div class="footer-col">
+        <h4>Aloqa</h4>
+        <a href="tel:+998990867652"><i class="fa-solid fa-phone"></i> +998 99-086-76-52</a>
+        <a href="#"><i class="fa-solid fa-location-dot"></i> Toshkent, Sergeli tumani</a>
+        <a href="#"><i class="fa-solid fa-clock"></i> Har kuni: 08:00 — 21:00</a>
+      </div>
+      <div class="footer-col">
+        <h4>Yangiliklarga obuna</h4>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Email manzilingiz" required />
+          <button type="submit" class="btn btn-white">OK</button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 MIF Build. Barcha huquqlar himoyalangan.</span>
+      <span>Faqat eng yaxshisidan</span>
+    </div>
+  </footer>
+
+  <!-- SAVAT DRAWER -->
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Savat <span id="cartDrawerCount">(0)</span></h3>
+      <button class="icon-btn" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer">
+      <p class="empty-msg">Savat hozircha bo'sh.</p>
+    </div>
+    <div class="drawer-foot">
+      <div class="total-row">
+        <span>Jami:</span>
+        <strong id="cartTotalPrice">0 so'm</strong>
+      </div>
+      <button class="btn btn-black btn-block" id="checkoutBtn">Buyurtma berish</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- AZIK AI YORDAMCHISI TUGMASI VA OYNASI -->
+  <button class="ai-fab" id="aiFab" aria-label="AZIK AI yordamchi">
+    <i class="fa-solid fa-robot"></i>
+    <span>AZIK AI</span>
+  </button>
+
+  <div class="ai-panel" id="aiPanel" aria-hidden="true">
+    <div class="ai-head">
+      <div>
+        <strong>AZIK AI</strong>
+        <small>MIF Build maslahatchisi</small>
+      </div>
+      <button id="closeAiBtn" aria-label="Yopish"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="ai-messages" id="aiMessages">
+      <div class="ai-msg bot">Salom! Men <strong>AZIK AI</strong>. Sizga sement, bo'yoq, asbob tanlashda yoki hisob-kitobda yordam beraman. Nima qidiryapsiz?</div>
+    </div>
+    <form class="ai-form" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Savol yozing..." autocomplete="off" />
+      <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    (function () {
+      const CART_KEY = 'mif_build_cart_v1';
+      let cart = JSON.parse(localStorage.getItem(CART_KEY) || '[]');
+      let calcMode = 'paint';
+
+      const $ = (s) => document.querySelector(s);
+      const $$ = (s) => document.querySelectorAll(s);
+
+      function formatUZS(num) {
+        return Number(num).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + " so'm";
+      }
+
+      function showToast(msg) {
+        const t = $('#toast');
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(t._timer);
+        t._timer = setTimeout(() => t.classList.remove('show'), 2600);
+      }
+
+      function saveCart() {
+        localStorage.setItem(CART_KEY, JSON.stringify(cart));
+        renderCart();
+      }
+
+      function renderCart() {
+        const count = cart.reduce((s, i) => s + i.qty, 0);
+        const total = cart.reduce((s, i) => s + i.price * i.qty, 0);
+        $('#cartCount').textContent = count;
+        $('#cartDrawerCount').textContent = '(' + count + ')';
+        $('#cartTotalPrice').textContent = formatUZS(total);
+
+        const box = $('#cartItemsContainer');
+        if (!cart.length) {
+          box.innerHTML = '<p class="empty-msg">Savat hozircha bo\'sh.</p>';
+          return;
+        }
+        box.innerHTML = cart.map(item => `
+          <div class="cart-item">
+            <img src="${item.img}" alt="${item.name}" />
+            <div class="cart-item-info">
+              <h4>${item.name}</h4>
+              <strong>${formatUZS(item.price)}</strong>
+              <div class="qty-row">
+                <button data-act="dec" data-id="${item.id}">-</button>
+                <span>${item.qty}</span>
+                <button data-act="inc" data-id="${item.id}">+</button>
+                <button class="del-btn" data-act="del" data-id="${item.id}"><i class="fa-solid fa-trash"></i></button>
+              </div>
+            </div>
+          </div>
+        `).join('');
+      }
+
+      document.addEventListener('click', (e) => {
+        const addBtn = e.target.closest('.add-cart-btn');
+        if (addBtn) {
+          const { id, name, price, img } = addBtn.dataset;
+          const found = cart.find(i => i.id === id);
+          if (found) found.qty += 1;
+          else cart.push({ id, name, price: Number(price), img, qty: 1 });
+          saveCart();
+          showToast(name + " savatga qo'shildi!");
+          return;
+        }
+
+        const qtyBtn = e.target.closest('[data-act]');
+        if (qtyBtn) {
+          const id = qtyBtn.dataset.id;
+          const act = qtyBtn.dataset.act;
+          const item = cart.find(i => i.id === id);
+          if (!item) return;
+          if (act === 'inc') item.qty += 1;
+          if (act === 'dec') item.qty = Math.max(1, item.qty - 1);
+          if (act === 'del') cart = cart.filter(i => i.id !== id);
+          saveCart();
+        }
+      });
+
+      // Drawer va Modallar
+      const toggleCart = (open) => {
+        $('#cartDrawer').classList.toggle('open', open);
+        $('#backdrop').classList.toggle('show', open);
+      };
+      $('#openCartBtn').addEventListener('click', () => toggleCart(true));
+      $('#closeCartBtn').addEventListener('click', () => toggleCart(false));
+      $('#backdrop').addEventListener('click', () => toggleCart(false));
+
+      $('#checkoutBtn').addEventListener('click', () => {
+        if (!cart.length) return showToast('Avval savatga mahsulot qo\'shing!');
+        showToast("Buyurtmangiz qabul qilindi! Tez orada bog'lanamiz.");
+        cart = [];
+        saveCart();
+        toggleCart(false);
+      });
+
+      // Qidiruv overlay
+      const toggleSearch = (open) => $('#searchOverlay').classList.toggle('open', open);
+      $('#openSearchBtn').addEventListener('click', () => {
+        toggleSearch(true);
+        setTimeout(() => $('#globalSearchInput').focus(), 100);
+      });
+      $('#closeSearchBtn').addEventListener('click', () => toggleSearch(false));
+
+      // Mobil menyu
+      $('#mobileMenuBtn').addEventListener('click', () => {
+        $('#mainNav').classList.toggle('open');
+      });
+
+      // Filter tabs
+      $$('#homeFilterTabs .tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          $$('#homeFilterTabs .tab-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const filter = btn.dataset.filter;
+          $$('#homeProductsGrid .product-card').forEach(card => {
+            card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
+          });
+        });
+      });
+
+      // Kalkulyator
+      $$('.calc-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          $$('.calc-pill').forEach(p => p.classList.remove('active'));
+          pill.classList.add('active');
+          calcMode = pill.dataset.calc;
+          const lbl = $('#calcSecondLabel');
+          const inp = $('#calcLayers');
+          if (calcMode === 'paint') { lbl.textContent = 'Qatlamlar soni'; inp.value = 2; }
+          if (calcMode === 'cement') { lbl.textContent = 'Qalinlik (sm)'; inp.value = 5; }
+          if (calcMode === 'brick') { lbl.textContent = "G'isht qator qalinligi (1 yoki 2)"; inp.value = 1; }
+        });
+      });
+
+      $('#runCalcBtn').addEventListener('click', () => {
+        const area = Math.max(1, Number($('#calcArea').value) || 0);
+        const param = Math.max(1, Number($('#calcLayers').value) || 1);
+        let text = '', cost = 0;
+        if (calcMode === 'paint') {
+          const liters = Math.ceil(area * param * 0.13);
+          cost = liters * 42000;
+          text = `Taxminan ${liters} litr bo'yoq kerak`;
+        } else if (calcMode === 'cement') {
+          const bags = Math.ceil((area * (param / 100) * 1800) / 50 * 0.25);
+          cost = bags * 58000;
+          text = `Taxminan ${bags} qop sement (50 kg) kerak`;
+        } else {
+          const bricks = Math.ceil(area * 51 * param);
+          cost = bricks * 1500;
+          text = `Taxminan ${bricks} dona g'isht kerak`;
+        }
+        $('#calcOutput').textContent = text;
+        $('#calcCost').textContent = 'Taxminiy narx: ~' + formatUZS(cost);
+      });
+
+      // AZIK AI
+      $('#aiFab').addEventListener('click', () => $('#aiPanel').classList.toggle('open'));
+      $('#closeAiBtn').addEventListener('click', () => $('#aiPanel').classList.remove('open'));
+      $('#aiForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const input = $('#aiInput');
+        const q = input.value.trim();
+        if (!q) return;
+        const box = $('#aiMessages');
+        box.innerHTML += `<div class="ai-msg user">${q}</div>`;
+        input.value = '';
+        let reply = "Savolingiz bo'yicha +998 99-086-76-52 raqamiga murojaat qilishingiz yoki Katalog bo'limidan tanlashingiz mumkin.";
+        const low = q.toLowerCase();
+        if (low.includes('sement')) reply = "MIF Build'da Portland Sement M500 (50 kg) — 58 000 so'm. Ulgurji olsangiz chegirma bor.";
+        else if (low.includes('drel') || low.includes('perforator')) reply = "Eng ko'p sotilayotgan asbob: Bosch GBH 2-26 DRE (1 890 000 so'm) va DeWALT 20V (1 450 000 so'm).";
+        else if (low.includes('bo\'yoq') || low.includes('boyoq')) reply = "Tikkurila Euro Matt Oq (10 L) — 420 000 so'm. Fasad va ichki devorlar uchun juda chidamli.";
+        setTimeout(() => {
+          box.innerHTML += `<div class="ai-msg bot">${reply}</div>`;
+          box.scrollTop = box.scrollHeight;
+        }, 350);
+      });
+
+      $('#newsletterForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        showToast("Muvaffaqiyatli obuna bo'ldingiz!");
+        e.target.reset();
+      });
+
+      renderCart();
+    })();
+  </script>
+</body>
+</html>
